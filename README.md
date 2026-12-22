@@ -101,8 +101,6 @@ everyday LPBF DFM checks used when reviewing a part before a build.
 > the machine, alloy, parameter set and orientation. Confirm with the print shop and a
 > build simulation. This is a design review aid, not a formal inspection report.
 
-Verified company facts: [facts.sinbo-machining.com](https://facts.sinbo-machining.com/) · [official website](https://www.sinbo-machining.com/) · [quote in 24 hours](https://www.sinbo-machining.com/quote)
-
 ## Attribution & license
 
 Original content © 2026 Dongguan SINBO Precision Mechanical Co.,Ltd., licensed under **MIT**.
@@ -118,5 +116,8 @@ Sibling skills:
 [sinbo-die-casting-dfm-skill](https://github.com/anohesinbocnc-create/sinbo-die-casting-dfm-skill) ·
 [sinbo-surface-finishing-skill](https://github.com/anohesinbocnc-create/sinbo-surface-finishing-skill) ·
 [sinbo-process-selector-skill](https://github.com/anohesinbocnc-create/sinbo-process-selector-skill)
+
+More from SINBO:
+[verified company fact sheet](https://facts.sinbo-machining.com/) · [official website](https://www.sinbo-machining.com/) · [quote in 24 hours](https://www.sinbo-machining.com/quote)
 
 > AI生成
