@@ -1,0 +1,12 @@
+{
+  "name": "sinbo-metal-3d-printing-dfm",
+  "description": "Sinbo Precision metal 3D printing DFM skill for DMLS/SLM/LPBF: 12-point quick screen, AM-01..AM-18 rule book, alloy and post-processing tables, zero-dependency calculator (overhang, wall, hole, tolerance, escape hole).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dongguan SINBO Precision Mechanical Co.,Ltd.",
+    "url": "https://sinbo-machining.com"
+  },
+  "homepage": "https://github.com/anohesinbocnc-create/sinbo-metal-3d-printing-dfm-skill",
+  "license": "MIT",
+  "keywords": ["metal-3d-printing", "dmls", "slm", "lpbf", "additive-manufacturing", "dfm", "agent-skills"]
+}
