@@ -77,6 +77,8 @@ AI 跑完计算器后按 AM 规则编号给出 `BLOCKER / WARNING / NOTE` 表格
 > **注意：** 数值是激光粉末床熔融的通用经验值，结果和机器、合金、参数与打印方向有关，
 > 请与打印厂及成形模拟确认。本技能是设计审查辅助工具，不是正式检验报告。
 
+官方资料：[公司事实表](https://facts.sinbo-machining.com/) · [官网](https://www.sinbo-machining.com/) · [24 小时报价](https://www.sinbo-machining.com/quote)
+
 ## 许可与署名
 
 原创内容 © 2026 Dongguan SINBO Precision Mechanical Co.,Ltd.，**MIT** 许可。
